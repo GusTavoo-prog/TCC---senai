@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Recebe Certo – Mercado Freitas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2545;--ye:#FFC400;--bg:#EDF1F6;--sf:#fff;--tx:#0B2545;--mu:#4D5F78;--bd:#D2DAE6;--pri:#14532D;--okt:#0F4224;--r:#D62828;--a:#FFC400;--g:#2E9E5B;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#07162B;--sf:#0E2748;--tx:#E8EEF7;--mu:#9DB0C9;--bd:#23416B;--pri:#237A4B}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#07162B;--sf:#0E2748;--tx:#E8EEF7;--mu:#9DB0C9;--bd:#23416B;--pri:#237A4B}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.45 Barlow,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--navy);color:#fff;border-bottom:3px solid var(--ye);padding:10px 16px}
+.hi{max-width:640px;margin:auto;display:flex;align-items:center;gap:10px}
+.logo{width:36px;height:36px;border-radius:8px;background:var(--ye);color:var(--navy);display:grid;place-items:center;font:700 22px 'Barlow Condensed',sans-serif}
+.hi b{font:700 21px 'Barlow Condensed',sans-serif;display:block;line-height:1}
+.hi small{opacity:.8;font-size:13px}
+#hw{margin-left:auto;font-weight:600;font-size:14px;color:var(--ye)}
+main{max-width:480px;margin:auto;padding:16px 16px 100px}
+h2,h3{font-family:'Barlow Condensed',sans-serif;margin:4px 0 6px;line-height:1.1}
+h2{font-size:30px}h3{font-size:21px}
+.mu{color:var(--mu);margin:0 0 12px}
+.big{font:700 24px 'Barlow Condensed',sans-serif}
+.c{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sp{height:10px}
+label{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}
+.i{width:100%;padding:12px;border:2px solid var(--bd);border-radius:10px;background:var(--sf);color:var(--tx);font:inherit}
+.i:focus{border-color:var(--ye);outline:none}
+.b{display:block;width:100%;min-height:48px;padding:12px 16px;border:0;border-radius:10px;background:var(--pri);color:#fff;font:600 16px Barlow,sans-serif;cursor:pointer}
+.b.y{background:var(--ye);color:var(--navy)}
+.b.o{background:transparent;color:var(--tx);border:2px solid var(--bd)}
+.b:disabled{opacity:.45}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ye);outline-offset:2px}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sg button{min-height:46px;border-radius:10px;border:2px solid var(--bd);background:var(--sf);color:var(--tx);font:600 15px Barlow,sans-serif}
+.sg button.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pn{min-height:22px;margin-top:6px;font-weight:600}.pn.ok{color:var(--g)}.pn.er{color:#E5484D}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px}
+.ch{flex:none;border:1px dashed var(--mu);background:transparent;color:var(--mu);border-radius:99px;padding:6px 10px;font:500 13px Barlow,sans-serif}
+video{display:none;width:100%;border-radius:10px;margin-top:8px;background:#000}
+.m{padding:10px 12px;border-radius:10px;background:#FFF4CC;color:#4a3b00;border-left:5px solid var(--ye);margin:10px 0}
+.m.e{background:#FDE8E6;color:#7A1A12;border-color:#D62828}
+.m.ok{background:#D7F0E1;color:#0F4224;border-color:#2E9E5B}
+.bg{display:inline-block;padding:2px 10px;border-radius:99px;font-weight:600;font-size:13px;white-space:nowrap}
+.bg.ok{background:#D7F0E1;color:#0F4224}.bg.no{background:#FDE8E6;color:#7A1A12}.bg.ye{background:var(--ye);color:var(--navy)}
+.x{border:0;background:transparent;color:var(--mu);font-size:20px;min-width:44px;min-height:44px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;color:var(--mu);font-weight:600}
+th,td{padding:8px 6px;border-bottom:1px solid var(--bd)}
+.ck{display:flex;gap:8px;align-items:center;font-weight:500}.ck input{width:22px;height:22px}
+.lb{display:flex;background:#fff;color:#0B2545;border:1px solid #C9D3E0;border-radius:6px;margin-bottom:10px;overflow:hidden;font-size:14px;line-height:1.35}
+.lb .bar{width:16px;flex:none}
+.k-r .bar{background:var(--r)}.k-a .bar{background:var(--a)}.k-g .bar{background:var(--g)}
+.lb .bd{padding:10px 12px;flex:1;display:block}
+.pt{display:block;font:700 20px 'Barlow Condensed',sans-serif}
+.lb .ck{margin-top:6px;font-size:14px}
+.gh{display:flex;align-items:center;gap:8px;margin:18px 0 8px}
+.sw{width:18px;height:18px;border-radius:4px;flex:none}
+.pg{height:10px;border-radius:9px;background:var(--bd);margin-top:8px;overflow:hidden}.pg i{display:block;height:100%;background:var(--pri)}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.kp .c{margin:0}.kp b{font:700 28px 'Barlow Condensed',sans-serif;display:block}.kp span{font-size:13px;color:var(--mu)}
+.product-choice{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:48px;margin-top:8px;padding:10px 12px;border:2px solid var(--bd);border-radius:10px;background:var(--sf);color:var(--tx);text-align:left;font:600 15px Barlow,sans-serif}
+.product-choice.on{border-color:var(--pri);background:var(--pri);color:#fff}
+.product-choice small{font-weight:400;opacity:.85}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--navy);padding-bottom:env(safe-area-inset-bottom,0px);z-index:9}
+nav div{max-width:480px;margin:auto;display:flex}
+nav button{flex:1;min-height:56px;border:0;border-top:4px solid transparent;background:transparent;color:#B9C6DA;font:600 15px Barlow,sans-serif}
+nav button.on{color:var(--ye);border-top-color:var(--ye)}
+textarea.i{resize:vertical}
+@media print{header,nav,.np,body::before{display:none!important}body{background:#fff}.c{border:0}}
+</style>
+</head>
+<body>
+<header><div class="hi"><div class="logo">R</div><div><b>Recebe Certo</b><small>Mercado Freitas, recebimento</small></div><span id="hw"></span><button id="logout" class="ch" hidden onclick="logout()">Sair</button></div></header>
+<main id="app"></main>
+<nav><div><button data-v="conf" onclick="go('conf')">Conferir</button><button data-v="labels" onclick="go('labels')">Etiquetas</button><button data-v="hist" onclick="go('hist')">Histórico</button><button data-v="manager" onclick="go('manager')">Gerente</button></div></nav>
+<script>
+const LEGACY_CAT=[['7891000100103','Leite integral UHT 1 L',180],['7891000200208','Iogurte natural 170 g',45],['7891000300305','Queijo mussarela fatiado 150 g',90],['7891000400402','Arroz tipo 1 5 kg',365],['7891000500509','Feijão carioca 1 kg',365],['7891000600606','Biscoito recheado 140 g',270],['7891000700703','Suco de laranja 1 L',120],['7891000800800','Detergente neutro 500 mL',730]].map(([c,n,s])=>({c,n,s}));
+let CAT=[],NFS=[];
+const CN={r:'Vermelho',a:'Amarelo',g:'Verde'},CR={r:'vence em até 30 dias',a:'vence de 31 a 90 dias',g:'vence em mais de 90 dias'};
+const KEY='recebecerto1';
+let H=[],S={v:'home',pv:'',who:'',f:{c:'',q:1,cond:'ok',v:''},recs:[],msg:'',pend:'',occ:{obs:'',who:'',ok:false},cur:null,res:null,active:false,csvid:0,csv:'',managerMsg:'',storageError:'',session:null,authLoading:true,revision:0,audit:[],remoteChanged:false,remoteRevision:0,loginMsg:'',users:[],search:'',from:'',to:'',status:''},stream=null;
+let M={id:'',f:'',items:[newManagerItem()],msg:''};
+let saveChain=Promise.resolve();
+function newManagerItem(){return{c:'',n:'',q:'',s:365}}
+function api(path,options={}){return fetch(path,{credentials:'same-origin',...options,headers:{'Content-Type':'application/json',...(options.headers||{})}}).then(async response=>{const data=await response.json().catch(()=>({error:'Resposta inválida do servidor.'}));if(!response.ok)throw Object.assign(new Error(data.error||'Erro na solicitação.'),{status:response.status,data});return data})}
+function sharedState(){return{h:H,who:S.who,nfs:NFS,cat:CAT}}
+function applySharedState(state){H=state.h;NFS=state.nfs;CAT=state.cat}
+function save(action='Atualizou dados.'){
+  const snapshot=JSON.parse(JSON.stringify(sharedState()));
+  const task=saveChain.then(async()=>{if(!S.session)return false;const result=await api('/api/data',{method:'PUT',body:JSON.stringify({revision:S.revision,state:snapshot,action})});S.revision=result.revision;if(result.audit)S.audit=result.audit;S.storageError='';return true}).catch(e=>{S.storageError=e.message;if(e.status===409){S.remoteChanged=true;S.remoteRevision=e.data.revision}if(e.status===401)S.session=null;return false});
+  saveChain=task.then(()=>{},()=>{});return task
+}
+async function syncData(migrate=false){
+  const result=await api('/api/data');S.revision=result.revision;S.audit=result.audit||[];
+  let migrationError='';
+  if(migrate&&result.revision===0&&S.session.role==='admin'){
+    try{const legacy=JSON.parse(localStorage.getItem(KEY)||'{}');H=Array.isArray(legacy.h)?legacy.h:[];NFS=Array.isArray(legacy.nfs)?legacy.nfs:[];CAT=Array.isArray(legacy.cat)?legacy.cat:(H.length?LEGACY_CAT:[])}
+    catch(e){migrationError='Não foi possível ler os dados antigos deste navegador.'}
+  }
+  if(migrate&&result.revision===0&&S.session.role==='admin'&&(H.length||NFS.length||CAT.length)){
+    const migrated=await api('/api/data',{method:'PUT',body:JSON.stringify({revision:result.revision,state:sharedState(),action:'Importou os dados anteriores deste navegador.'})});
+    S.revision=migrated.revision;S.audit=migrated.audit||S.audit
+  }else applySharedState(result.state);
+  try{localStorage.removeItem(KEY)}catch(e){migrationError='Não foi possível remover a cópia antiga dos dados deste navegador.'}
+  S.who=S.session.displayName;S.remoteChanged=false;S.storageError=migrationError;
+  if(S.session.role==='admin'){const users=await api('/api/users');S.users=users.users}
+}
+async function boot(){
+  try{const result=await api('/api/me');S.session=result.user;if(S.session)await syncData(true);else S.loginMsg='Entre com sua conta para acessar os dados.'}
+  catch(e){S.session=null;S.loginMsg=e.status===401?'Entre com sua conta para acessar os dados.':e.message}
+  S.authLoading=false;render();
+  if(S.session&&!S.syncTimer)S.syncTimer=setInterval(checkForUpdates,15000)
+}
+async function checkForUpdates(){
+  if(!S.session||document.hidden)return;
+  try{const result=await api('/api/data');S.audit=result.audit||[];if(result.revision!==S.revision){S.remoteChanged=true;S.remoteRevision=result.revision;render()}}
+  catch(e){if(e.status===401){stopv();S.session=null;S.active=false;S.res=null;S.recs=[];S.nf=null;S.loginMsg='Sua sessão expirou. Entre novamente.';render()}}
+}
+async function refreshShared(){try{await syncData();render()}catch(e){S.storageError=e.message;render()}}
+async function login(){
+  const username=$('username').value.trim(),password=$('password').value;
+  try{const result=await api('/api/login',{method:'POST',body:JSON.stringify({username,password})});S.session=result.user;S.v='home';S.active=false;S.res=null;S.recs=[];S.nf=null;S.loginMsg='';await syncData(true);S.authLoading=false;render();if(!S.syncTimer)S.syncTimer=setInterval(checkForUpdates,15000)}
+  catch(e){S.session=null;S.loginMsg=e.message;render()}
+}
+async function logout(){stopv();await api('/api/logout',{method:'POST',body:'{}'}).catch(()=>{});S.session=null;S.active=false;S.res=null;S.recs=[];S.nf=null;S.v='home';S.authLoading=false;render()}
+const $=i=>document.getElementById(i),P=c=>CAT.find(x=>x.c===c);
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const jsarg=s=>esc(JSON.stringify(String(s)));
+const days=v=>{const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(v+'T00:00')-t)/864e5)};
+const col=d=>d<=30?'r':d<=90?'a':'g';
+const fd=v=>v.split('-').reverse().join('/');
+const mmss=s=>Math.floor(s/60)+' min '+String(s%60).padStart(2,'0')+' s';
+const hasInvoiceHistory=n=>H.some(h=>h.nf===n.id&&h.f===n.f);
+
+function go(v){S.v=v==='conf'?(S.active?(S.res?'result':'count'):'home'):v;S.msg='';render()}
+function start(index){S.nf=NFS[index];if(!S.nf)return;if(hasInvoiceHistory(S.nf)&&!confirm('Esta nota já foi conferida. Iniciar uma nova conferência para a mesma NF?'))return;S.recs=[];S.res=null;S.t0=Date.now();S.active=true;S.f={c:'',q:1,cond:'ok',v:''};S.msg='';S.pend='';S.v='count';render()}
+function setc(c){S.f.c=c;const p=P(c),n=$('pn');n.textContent=p?p.n:(c?'Código não cadastrado':'');n.className='pn '+(p?'ok':'er');if($('cod').value!==c)$('cod').value=c}
+function chooseInvoiceProduct(c){S.f.c=c;S.f.q=1;S.pend='';S.msg='';render();focusQty()}
+function focusQty(){const q=$('qty');if(q){q.focus();q.select()}}
+function stopv(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}const v=$('vid');if(v)v.style.display='none'}
+async function scan(){
+  if(!('BarcodeDetector' in window)||!navigator.mediaDevices){S.msg='A câmera não está disponível neste aparelho. Digite o código ou use um leitor de código de barras USB.';render();return}
+  try{const supported=await BarcodeDetector.getSupportedFormats(),wanted=['ean_13','ean_8','upc_a','upc_e','code_128'].filter(x=>supported.includes(x));if(!wanted.length){S.msg='Este navegador não reconhece os formatos de código de barras dos produtos. Use um leitor USB ou digite o código.';render();return}
+    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'}}});const v=$('vid');v.srcObject=stream;v.style.display='block';await v.play();const d=new BarcodeDetector({formats:wanted});
+    const loop=async()=>{if(!stream)return;try{const r=await d.detect(v);if(r.length){const c=r[0].rawValue;stopv();setc(c);focusQty();return}}catch(e){stopv();S.msg='A câmera abriu, mas não conseguiu ler o código. Tente aproximar o produto ou use um leitor USB.';render();return}setTimeout(loop,300)};loop()}
+  catch(e){stopv();S.msg=e.name==='NotAllowedError'?'Permita o acesso à câmera nas configurações do navegador e tente novamente.':'Não foi possível iniciar a câmera. Digite o código ou use um leitor USB.';render()}
+}
+function setManagerItem(i,key,value){M.items[i][key]=value}
+function addManagerItem(){M.items.push(newManagerItem());render()}
+function removeManagerItem(i){if(M.items.length>1)M.items.splice(i,1);render()}
+function setManagerField(key,value){M[key]=value}
+function xmlText(root,name){const node=root.getElementsByTagNameNS('*',name)[0]||root.getElementsByTagName(name)[0];return node?node.textContent.trim():''}
+async function importNfe(input){
+  const file=input.files&&input.files[0];if(!file)return;
+  try{
+    const xml=await file.text(),doc=new DOMParser().parseFromString(xml,'application/xml');
+    if(doc.getElementsByTagName('parsererror').length)throw new Error('O arquivo selecionado não contém um XML válido.');
+    const id=xmlText(doc,'nNF'),supplier=xmlText(doc,'xNome'),details=Array.from(doc.getElementsByTagNameNS('*','det'));
+    if(!id||!supplier||!details.length)throw new Error('Não encontrei número da nota, fornecedor ou itens neste XML. Selecione o XML de uma NF-e.');
+    M.id=id;M.f=supplier;
+    M.items=details.map(det=>{
+      const prod=det.getElementsByTagNameNS('*','prod')[0],ean=xmlText(prod,'cEAN'),eanTrib=xmlText(prod,'cEANTrib');
+      const code=[ean,eanTrib].find(x=>x&&x.toUpperCase()!=='SEM GTIN')||'';
+      return{c:code,n:xmlText(prod,'xProd'),q:xmlText(prod,'qCom'),s:365}
+    });
+    M.msg='XML carregado. Confira os códigos de barras e as quantidades antes de salvar.';
+  }catch(e){M.msg=e.message||'Não foi possível ler o XML selecionado.'}
+  input.value='';render()
+}
+async function saveInvoice(){
+  const id=M.id.trim(),supplier=M.f.trim();
+  if(!/^\d+$/.test(id)||!supplier){M.msg='Informe o número numérico da nota e o nome do fornecedor.';render();return}
+  if(NFS.some(n=>n.id===id&&n.f.toLowerCase()===supplier.toLowerCase())){M.msg='Essa nota deste fornecedor já está cadastrada.';render();return}
+  const items=[],products=new Map();
+  for(const item of M.items){
+    const c=item.c.trim(),n=item.n.trim(),q=Number(item.q),s=Number(item.s);
+    if(!c||!n||!Number.isInteger(q)||q<1||!Number.isInteger(s)||s<1){M.msg='Preencha em cada item o código de barras, o nome, a quantidade inteira e a validade padrão em dias.';render();return}
+    const known=P(c);
+    if(known&&known.n.toLowerCase()!==n.toLowerCase()){M.msg='O código '+c+' já está associado a “'+known.n+'”. Confira o produto antes de salvar.';render();return}
+    if(products.has(c)){if(products.get(c).n.toLowerCase()!==n.toLowerCase()){M.msg='Há nomes diferentes para o mesmo código de barras nesta nota.';render();return}products.get(c).q+=q}
+    else products.set(c,{c,n,q,s});
+  }
+  if(!products.size){M.msg='A nota precisa ter ao menos um item.';render();return}
+  const oldNfs=NFS,oldCat=CAT;
+  NFS=NFS.concat([{id,f:supplier,it:Array.from(products.values(),p=>[p.c,p.q])}]);
+  CAT=CAT.slice();
+  products.forEach(p=>{if(!P(p.c))CAT.push({c:p.c,n:p.n,s:p.s})});
+  if(!await save(`Cadastrou a NF ${id} de ${supplier}.`)){NFS=oldNfs;CAT=oldCat;render();return}
+  M={id:'',f:'',items:[newManagerItem()],msg:''};S.managerMsg='Nota cadastrada. Ela já aparece na tela Conferir.';render()
+}
+async function removeInvoice(i){
+  const invoice=NFS[i];
+  if(!invoice||H.some(h=>h.nf===invoice.id&&h.f===invoice.f)||S.active&&S.nf&&S.nf.id===invoice.id&&S.nf.f===invoice.f)return;
+  if(!confirm('Excluir a NF '+invoice.id+' de '+invoice.f+'?'))return;
+  const oldNfs=NFS;NFS=NFS.filter((_,index)=>index!==i);
+  if(!await save(`Excluiu a NF ${invoice.id} de ${invoice.f}.`)){NFS=oldNfs;render();return}
+  S.managerMsg='Nota excluída.';render()
+}
+function add(){
+  stopv();const f=S.f,p=P(f.c),q=parseInt(f.q);let m='';
+  if(!p)m='Bipe ou digite um código de barras cadastrado.';
+  else if(!Number.isInteger(q)||q<1)m='Informe uma quantidade inteira maior que zero.';
+  else if(!f.v)m='A validade é obrigatória. O item não avança sem ela.';
+  else{const d=days(f.v);
+    if(Number.isNaN(d))m='Informe uma validade válida.';
+    else if(d<0&&f.cond==='ok'){f.cond='av';m='Produto vencido não pode entrar como conforme. Marcamos como avariado: registre assim ou recuse o item.'}
+    else if(d>Math.max(p.s*1.5,p.s+30)&&S.pend!==f.c+f.v){S.pend=f.c+f.v;m='Atenção: a validade está a '+d+' dias, muito distante do padrão deste produto (cerca de '+p.s+' dias). Confira a data e toque em registrar de novo para confirmar.'}
+    else{const x=S.recs.find(r=>r.c===f.c&&r.v===f.v&&r.cond===f.cond);if(x)x.q+=q;else S.recs.push({c:f.c,q,cond:f.cond,v:f.v});S.f={c:'',q:1,cond:'ok',v:''};S.pend=''}}
+  S.msg=m;render()
+}
+function del(i){S.recs.splice(i,1);render()}
+async function finish(){stopv();try{const result=await api('/api/compare',{method:'POST',body:JSON.stringify({nf:S.nf.id,f:S.nf.f,recs:S.recs})});S.res=result.rows;S.dur=Math.round((Date.now()-S.t0)/1000);S.occ={obs:'',who:'',ok:false};S.msg='';S.v='result'}catch(e){S.msg=e.message}render()
+}
+async function fin(){
+  const bad=S.res.filter(r=>!r.ok);
+  if(bad.length&&!(S.occ.ok&&S.occ.who.trim())){S.msg='Divergência exige decisão: informe o responsável e marque a ciência para encerrar.';render();return}
+  const e={id:Date.now(),nf:S.nf.id,f:S.nf.f,who:S.who,at:new Date().toISOString(),dur:S.dur,res:S.res,
+    recs:S.recs.map(r=>{const d=days(r.v);return{...r,d,k:col(d),ap:0}}),occ:bad.length?{obs:S.occ.obs,who:S.occ.who}:null};
+  H.unshift(e);
+  if(!await save(`Finalizou a conferência da NF ${e.nf} (${e.f}).`)){H.shift();render();return}
+  S.cur=e;S.active=false;S.res=null;S.msg='';S.v='labels';render()
+}
+async function tog(i,v){const previous=S.cur.recs[i].ap;S.cur.recs[i].ap=v?1:0;if(!await save(`Atualizou etiquetas da NF ${S.cur.nf}.`))S.cur.recs[i].ap=previous;render()}
+function show(id){S.cur=H.find(h=>h.id===id);S.v='labels';render()}
+function erp(id){const e=H.find(h=>h.id===id);S.csvid=id;
+  S.csv=['nf;fornecedor;codigo;produto;quantidade;condicao;validade;cor;conferente'].concat(e.recs.map(r=>[e.nf,e.f,r.c,P(r.c).n,r.q,r.cond==='ok'?'conforme':'avariada',r.v,CN[r.k],e.who].join(';'))).join('\n');render()}
+function cp(){const t=$('csv');t.select();try{navigator.clipboard.writeText(t.value)}catch(x){try{document.execCommand('copy')}catch(y){}}$('cpm').textContent='Copiado. Cole no arquivo de importação do ERP.'}
+async function clr(){if(!confirm('Apagar todo o histórico de conferências? Essa ação não poderá ser desfeita sem um backup.'))return;const old=H;H=[];if(!await save('Apagou todo o histórico de conferências.'))H=old;else{S.cur=null;S.csvid=0}render()}
+async function loadUsers(){try{const result=await api('/api/users');S.users=result.users;render()}catch(e){S.managerMsg=e.message;render()}}
+async function createUser(){
+  const username=$('newuser').value.trim(),displayName=$('newname').value.trim(),password=$('newpass').value;
+  try{const result=await api('/api/users',{method:'POST',body:JSON.stringify({username,displayName,password})});S.revision=result.revision;S.audit=result.audit;S.managerMsg='Conta criada. Entregue a senha ao colaborador por um canal seguro.';await loadUsers()}
+  catch(e){S.managerMsg=e.message;render()}
+}
+async function disableUser(username){
+  if(!confirm('Desativar a conta '+username+'?'))return;
+  try{const result=await api('/api/users/disable',{method:'POST',body:JSON.stringify({username})});S.revision=result.revision;S.audit=result.audit;S.managerMsg='Conta desativada.';await loadUsers()}
+  catch(e){S.managerMsg=e.message;render()}
+}
+async function downloadBackup(){
+  try{const response=await fetch('/api/backup',{credentials:'same-origin'});if(!response.ok){const data=await response.json();throw new Error(data.error||'Falha ao criar backup.')}const blob=await response.blob(),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='recebe-certo-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+  catch(e){S.managerMsg=e.message;render()}
+}
+async function restoreBackup(input){
+  const file=input.files&&input.files[0];if(!file)return;
+  try{if(!confirm('Restaurar este backup substituirá notas e histórico atuais. Continue?'))return;const backup=JSON.parse(await file.text()),result=await api('/api/backup',{method:'PUT',body:JSON.stringify(backup)});applySharedState(result.state);S.revision=result.revision;S.audit=result.audit||[];S.cur=null;S.managerMsg='Backup restaurado com sucesso.'}
+  catch(e){S.managerMsg=e.message||'Não foi possível restaurar o backup.'}
+  finally{input.value='';render()}
+}
+function setReportFilter(key,value){S[key]=value;render()}
+
+function vHome(){
+  return `<h2>Entregas na doca</h2><p class="mu">Você vê só o fornecedor e o número da nota. As quantidades ficam ocultas até finalizar a contagem. Os dados são compartilhados com a equipe.</p>`
+  +NFS.map((n,i)=>{const d=hasInvoiceHistory(n);return `<div class="c"><div class="row"><div><span class="big">NF ${esc(n.id)}</span><div class="mu" style="margin:0">${esc(n.f)}</div></div>${d?'<span class="bg ok">Conferida</span>':''}</div><div class="sp"></div><button class="b ${d?'o':''}" onclick="start(${i})">${d?'Conferir de novo':'Iniciar conferência'}</button></div>`}).join('')
+  +(NFS.length?'':'<div class="c"><h3>Nenhuma nota cadastrada</h3><p class="mu">Peça ao gerente para cadastrar a nota ou importar o XML na área Gerente.</p></div>')}
+function vCount(){const f=S.f,p=P(f.c);
+  return `<div class="c"><div class="row"><div><span class="big">NF ${esc(S.nf.id)}</span><div class="mu" style="margin:0">${esc(S.nf.f)}</div></div><span class="bg ye">Contagem cega</span></div></div>
+  <div class="c"><h3>Produtos desta nota</h3><p class="mu">Toque no produto para selecioná-lo sem precisar do leitor. As quantidades da nota continuam ocultas até finalizar a contagem.</p>
+  ${S.nf.it.map(([c])=>{const product=P(c),count=S.recs.filter(r=>r.c===c).reduce((sum,r)=>sum+r.q,0);return `<button class="product-choice ${f.c===c?'on':''}" onclick="chooseInvoiceProduct(${jsarg(c)})"><span>${esc(product?product.n:c)}</span><small>${count?`Contado: ${count}`:'Ainda não contado'}${f.c===c?' · Selecionado':''}</small></button>`}).join('')}</div>
+  <div class="c"><label style="margin-top:0">Código de barras</label>
+  <div class="row" style="gap:8px"><input id="cod" class="i" inputmode="numeric" placeholder="Bipe ou digite" value="${esc(f.c)}" oninput="setc(this.value)" onkeydown="if(event.key==='Enter'){event.preventDefault();focusQty()}"><button class="b y" style="width:auto" onclick="scan()">Câmera</button></div>
+  <div id="pn" class="pn ${p?'ok':'er'}">${p?esc(p.n):(f.c?'Código não cadastrado':'')}</div>
+  <video id="vid" playsinline muted onclick="stopv()"></video>
+  <p class="mu">Use a câmera ou um leitor USB; depois de bipar, pressione Enter para informar a quantidade.</p>
+  <div class="g2"><div><label>Quantidade contada</label><input id="qty" class="i" type="number" min="1" inputmode="numeric" value="${f.q}" oninput="S.f.q=this.value"></div>
+  <div><label>Validade (obrigatória)</label><input class="i" type="date" value="${f.v}" oninput="S.f.v=this.value" onchange="S.f.v=this.value"></div></div>
+  <label>Condição</label><div class="sg"><button class="${f.cond==='ok'?'on':''}" onclick="S.f.cond='ok';render()">Conforme</button><button class="${f.cond==='av'?'on':''}" onclick="S.f.cond='av';render()">Avariada</button></div>
+  ${S.msg?`<div class="m">${S.msg}</div>`:''}<div class="sp"></div><button class="b" onclick="add()">Registrar item</button></div>
+  <h3>Itens contados (${S.recs.length})</h3>`
+  +(S.recs.length?S.recs.map((r,i)=>`<div class="c row"><div><b>${esc(P(r.c).n)}</b><div class="mu" style="margin:0">${r.q} unidades, validade ${fd(r.v)}, ${r.cond==='ok'?'conforme':'avariada'}</div></div><button class="x" onclick="del(${i})" aria-label="Remover item">✕</button></div>`).join(''):'<p class="mu">Nenhum item ainda. Bipe o primeiro produto da entrega.</p>')
+  +`<button class="b" ${S.recs.length?'':'disabled'} onclick="finish()">Finalizar conferência</button><div class="sp"></div><button class="b o" onclick="stopv();S.active=false;S.v='home';render()">Cancelar conferência</button>`}
+function vRes(){const rows=S.res,bad=rows.filter(r=>!r.ok);
+  const st=r=>r.x?'Fora da nota':r.a?r.a+' avariada(s)':r.t<r.e?'Faltam '+(r.e-r.t):r.t>r.e?'Sobram '+(r.t-r.e):'Confere';
+  return `<h2>Resultado</h2><p class="mu">Agora a nota fiscal foi revelada. Tempo de conferência: ${mmss(S.dur)}.</p>
+  <div class="c" style="overflow-x:auto"><table><tr><th>Produto</th><th>Nota</th><th>Contado</th><th>Situação</th></tr>${rows.map(r=>`<tr><td>${esc(P(r.c).n)}</td><td>${r.e}</td><td>${r.t}</td><td><span class="bg ${r.ok?'ok':'no'}">${st(r)}</span></td></tr>`).join('')}</table></div>`
+  +(bad.length?`<div class="c"><h3>Divergência exige decisão</h3><p class="mu">${bad.length} item(ns) não conferem. Abra a ocorrência para tratar com Compras e o fornecedor.</p>
+  <label>O que aconteceu</label><textarea class="i" rows="3" oninput="S.occ.obs=this.value">${esc(S.occ.obs)}</textarea>
+  <label>Responsável que tomou ciência</label><input class="i" value="${esc(S.occ.who)}" oninput="S.occ.who=this.value">
+  <div class="sp"></div><label class="ck"><input type="checkbox" ${S.occ.ok?'checked':''} onchange="S.occ.ok=this.checked"> O responsável está ciente da divergência</label></div>`:'<div class="m ok">Tudo confere com a nota. Os itens conformes seguem para as etiquetas.</div>')
+  +(S.msg?`<div class="m e">${S.msg}</div>`:'')
+  +`<button class="b" onclick="fin()">${bad.length?'Abrir ocorrência e encerrar':'Encerrar e gerar etiquetas'}</button><div class="sp"></div><button class="b o" onclick="S.res=null;S.msg='';S.v='count';render()">Voltar à contagem</button>`}
+function vLab(){const e=S.cur;
+  if(!e)return `<div class="c"><h3>Nenhuma etiqueta na fila</h3><p class="mu">Finalize uma conferência para liberar as etiquetas dos itens conferidos.</p></div>`;
+  const L=e.recs.map((r,i)=>({...r,i})).filter(r=>r.cond==='ok'),nA=e.recs.length-L.length,ap=L.filter(r=>r.ap).length,pc=L.length?Math.round(ap/L.length*100):0;
+  return `<h2>Etiquetas por cor</h2><p class="mu">NF ${esc(e.nf)}, ${esc(e.f)}. Cole as vermelhas primeiro: esse lote sai primeiro.</p>
+  <div class="c"><div class="row"><b>${ap} de ${L.length} coladas</b><span class="mu" style="margin:0">${pc}%</span></div><div class="pg"><i style="width:${pc}%"></i></div></div>`
+  +['r','a','g'].map(k=>{const g=L.filter(r=>r.k===k);return g.length?`<h3 class="gh"><span class="sw" style="background:var(--${k})"></span>${CN[k]}: ${CR[k]} (${g.length})</h3>`
+    +g.map(r=>`<label class="lb k-${k}"><span class="bar"></span><span class="bd"><span class="pt">${esc(P(r.c).n)}</span>Validade ${fd(r.v)}, em ${r.d} dias<br>NF ${esc(e.nf)}, ${r.q} unidades<br>Conferente: ${esc(e.who)}<span class="ck"><input type="checkbox" ${r.ap?'checked':''} onchange="tog(${r.i},this.checked)"> Etiqueta colada</span></span></label>`).join(''):''}).join('')
+  +(nA?`<div class="m">${nA} lote(s) avariado(s) não geram etiqueta.</div>`:'')
+  +`<div class="sp"></div><button class="b y np" onclick="try{print()}catch(x){}">Imprimir fila de etiquetas</button>`}
+function vHist(){
+  const filtered=H.filter(e=>{const day=e.at.slice(0,10),term=S.search.trim().toLocaleLowerCase('pt-BR'),divergent=e.res.some(r=>!r.ok);return(!term||(`${e.nf} ${e.f} ${e.who}`).toLocaleLowerCase('pt-BR').includes(term))&&(!S.from||day>=S.from)&&(!S.to||day<=S.to)&&(!S.status||(S.status==='divergencia'?divergent:!divergent))});
+  const rows=filtered.flatMap(e=>e.res),recs=filtered.flatMap(e=>e.recs.filter(r=>r.cond==='ok')),ap=recs.filter(r=>r.ap).length;
+  const acc=rows.length?Math.round(rows.filter(r=>r.ok).length/rows.length*100)+'%':'—',lab=recs.length?Math.round(ap/recs.length*100)+'%':'—';
+  const tm=filtered.length?mmss(Math.round(filtered.reduce((s,e)=>s+e.dur,0)/filtered.length)):'—',nv=filtered.flatMap(e=>e.recs).filter(r=>!r.v).length;
+  return `<h2>Relatórios e histórico</h2><div class="c"><label>Buscar por NF, fornecedor ou conferente</label><input class="i" value="${esc(S.search)}" oninput="S.search=this.value" onkeydown="if(event.key==='Enter')render()"><div class="g2"><div><label>De</label><input class="i" type="date" value="${esc(S.from)}" onchange="setReportFilter('from',this.value)"></div><div><label>Até</label><input class="i" type="date" value="${esc(S.to)}" onchange="setReportFilter('to',this.value)"></div></div><label>Situação</label><select class="i" onchange="setReportFilter('status',this.value)"><option value="" ${S.status===''?'selected':''}>Todas</option><option value="confere" ${S.status==='confere'?'selected':''}>Sem divergência</option><option value="divergencia" ${S.status==='divergencia'?'selected':''}>Com divergência</option></select><div class="sp"></div><div class="g2"><button class="b" onclick="render()">Aplicar filtros</button><button class="b o" onclick="S.search='';S.from='';S.to='';S.status='';render()">Limpar filtros</button></div></div><div class="kp">
+  <div class="c"><b>${acc}</b><span>Acurácia do recebimento (meta: próxima de 100%)</span></div>
+  <div class="c"><b>${nv}</b><span>Cadastros sem validade (meta: zero)</span></div>
+  <div class="c"><b>${lab}</b><span>Etiquetagem completa (meta: 100%)</span></div>
+  <div class="c"><b>${tm}</b><span>Tempo médio por nota fiscal</span></div></div><p class="mu">${filtered.length} conferência(s) no período.</p>`
+  +(filtered.length?filtered.map(e=>`<div class="c"><div class="row"><span class="big">NF ${esc(e.nf)}</span><span class="bg ${e.occ?'no':'ok'}">${e.occ?'Ocorrência aberta':'Sem divergência'}</span></div>
+  <div class="mu" style="margin:0">${esc(e.f)}</div><div class="mu">${new Date(e.at).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})}, conferente ${esc(e.who)}</div>
+  ${e.occ?`<div class="m">${esc(e.occ.obs||'Sem descrição')} (ciência: ${esc(e.occ.who)})</div>`:''}
+  <div class="g2"><button class="b o" onclick="show(${e.id})">Ver etiquetas</button><button class="b o" onclick="erp(${e.id})">Dados para o ERP</button></div>
+  ${S.csvid===e.id?`<label>Arquivo para importação</label><textarea id="csv" class="i" rows="5" readonly>${esc(S.csv)}</textarea><div class="sp"></div><button class="b y" onclick="cp()">Copiar dados</button><p id="cpm" class="mu"></p>`:''}</div>`).join('')
+  +(S.session.role==='admin'&&S.audit.length?`<h3>Atividade do sistema</h3>${S.audit.slice(0,50).map(a=>`<div class="c"><b>${esc(a.name)} (${esc(a.username)})</b><div class="mu">${new Date(a.at).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})} · ${esc(a.action)}</div></div>`).join('')}`:'')
+  +(S.session.role==='admin'&&H.length?`<button class="b o" onclick="clr()">Apagar histórico</button>`:''):'<div class="c"><h3>Nenhuma conferência neste período</h3><p class="mu">Ajuste os filtros ou faça uma conferência para ver os indicadores.</p></div>')}
+
+function vManager(){
+  if(S.session.role!=='admin')return `<h2>Acesso restrito</h2><div class="m e">Apenas o gerente pode acessar esta área.</div>`;
+  const form=`<div class="c"><h3>Cadastrar uma nota</h3><p class="mu">Digite os dados ou carregue um XML de NF-e. Confira os itens e as quantidades antes de salvar.</p>
+    <label>Importar XML de NF-e</label><input class="i" type="file" accept=".xml,text/xml,application/xml" onchange="importNfe(this)">
+    <label>Número da nota</label><input class="i" value="${esc(M.id)}" oninput="setManagerField('id',this.value)">
+    <label>Fornecedor</label><input class="i" value="${esc(M.f)}" oninput="setManagerField('f',this.value)">
+    <h3 style="margin-top:18px">Produtos e quantidades</h3>
+    ${M.items.map((item,i)=>`<div class="c"><div class="row"><b>Item ${i+1}</b>${M.items.length>1?`<button class="x" onclick="removeManagerItem(${i})" aria-label="Remover item">×</button>`:''}</div>
+      <label>Código de barras</label><input class="i" inputmode="numeric" value="${esc(item.c)}" oninput="setManagerItem(${i},'c',this.value)">
+      <label>Nome do produto</label><input class="i" value="${esc(item.n)}" oninput="setManagerItem(${i},'n',this.value)">
+      <div class="g2"><div><label>Quantidade na nota</label><input class="i" type="number" min="1" step="1" value="${esc(item.q)}" oninput="setManagerItem(${i},'q',this.value)"></div>
+      <div><label>Validade padrão (dias)</label><input class="i" type="number" min="1" step="1" value="${esc(item.s)}" oninput="setManagerItem(${i},'s',this.value)"></div></div></div>`).join('')}
+    <button class="b o" onclick="addManagerItem()">Adicionar produto</button>${M.msg?`<div class="m ${M.msg.startsWith('XML carregado')?'ok':'e'}">${esc(M.msg)}</div>`:''}<div class="sp"></div><button class="b" onclick="saveInvoice()">Salvar nota</button>
+    <p class="mu">A validade padrão ajuda a sinalizar datas muito distantes; informe uma estimativa adequada ao produto.</p></div>`;
+  const invoices=NFS.length?NFS.map((n,i)=>`<div class="c"><div class="row"><span class="big">NF ${esc(n.id)}</span><span class="bg ${hasInvoiceHistory(n)?'ok':'ye'}">${hasInvoiceHistory(n)?'Conferida':'Pendente'}</span></div><div class="mu">${esc(n.f)}</div><p class="mu">${n.it.map(([c,q])=>`${esc(P(c)?P(c).n:c)}: ${q}`).join(' · ')}</p>${hasInvoiceHistory(n)?'':'<button class="b o" onclick="removeInvoice('+i+')">Excluir nota</button>'}</div>`).join(''):'<p class="mu">Ainda não há notas cadastradas.</p>';
+  const users=S.users.map(u=>`<div class="c row"><div><b>${esc(u.displayName)}</b><div class="mu" style="margin:0">${esc(u.username)} · ${u.role==='admin'?'Gerente':'Colaborador'}${u.disabled?' · Desativado':''}</div></div>${u.role!=='admin'&&!u.disabled?`<button class="b o" style="width:auto" onclick="disableUser('${esc(u.username)}')">Desativar</button>`:''}</div>`).join('');
+  return `<h2>Área do gerente</h2><p class="mu">Notas, contas e dados compartilhados neste servidor.</p>${S.managerMsg?`<div class="m ${S.managerMsg.includes('sucesso')||S.managerMsg.includes('criada')||S.managerMsg.includes('desativada')||S.managerMsg.includes('cadastrada')?'ok':'e'}">${esc(S.managerMsg)}</div>`:''}${form}<h3>Notas cadastradas</h3>${invoices}
+  <h3>Contas de acesso</h3><div class="c"><p class="mu">Crie uma conta individual por colaborador. Use uma senha única com pelo menos 12 caracteres e compartilhe-a em particular.</p><label>Usuário</label><input id="newuser" class="i" autocomplete="off" placeholder="ex.: joao.silva"><label>Nome do colaborador</label><input id="newname" class="i" autocomplete="name"><label>Senha inicial (mínimo 12 caracteres)</label><input id="newpass" class="i" type="password" autocomplete="new-password"><div class="sp"></div><button class="b" onclick="createUser()">Criar conta</button></div>${users}
+  <h3>Backup e recuperação</h3><div class="c"><p class="mu">Guarde backups em local seguro; eles contêm notas e histórico completos.</p><button class="b y" onclick="downloadBackup()">Baixar backup</button><label>Restaurar arquivo de backup</label><input class="i" type="file" accept=".json,application/json" onchange="restoreBackup(this)"></div>
+  <button class="b o" onclick="logout()">Sair da conta</button>`
+}
+
+function vLogin(){
+  if(S.authLoading)return `<div class="c"><h2>Carregando…</h2><p class="mu">Conectando ao servidor seguro.</p></div>`;
+  return `<div class="c"><h2>Entrar</h2><p class="mu">Use a conta fornecida pelo gerente. Seus dados são sincronizados pelo servidor.</p><label>Usuário</label><input id="username" class="i" autocomplete="username" onkeydown="if(event.key==='Enter')$('password').focus()"><label>Senha</label><input id="password" class="i" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')login()">${S.loginMsg?`<div class="m e">${esc(S.loginMsg)}</div>`:''}<div class="sp"></div><button class="b" onclick="login()">Entrar</button></div>`
+}
+
+function render(){
+  $('hw').textContent=S.session?S.session.displayName:'';
+  $('logout').hidden=!S.session;
+  document.querySelector('nav').hidden=!S.session;
+  document.querySelector('nav button[data-v="manager"]').hidden=!S.session||S.session.role!=='admin';
+  $('app').innerHTML=S.session?({home:vHome,count:vCount,result:vRes,labels:vLab,hist:vHist,manager:vManager})[S.v]():vLogin();
+  if(S.storageError)$('app').insertAdjacentHTML('afterbegin',`<div class="m e">${esc(S.storageError)}</div>`);
+  if(S.remoteChanged)$('app').insertAdjacentHTML('afterbegin',`<div class="m">Há dados atualizados em outro aparelho. <button class="ch" onclick="refreshShared()">Atualizar agora</button></div>`);
+  const m={home:'conf',count:'conf',result:'conf',labels:'labels',hist:'hist',manager:'manager'}[S.v];
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===m));
+  if(S.v!==S.pv){scrollTo(0,0);S.pv=S.v}
+}
+render();boot();
+</script>
+</body>
+</html>
